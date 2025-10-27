@@ -1,0 +1,9 @@
+-s dir
+--name gha-secrets-setup
+--description "GitHub Actions secrets setup tool"
+--url "https://github.com/cdzombak/gha-secrets-setup"
+--maintainer "Chris Dzombak <https://www.dzombak.com>"
+--license MIT
+--depends gh
+--depends git
+--architecture all
